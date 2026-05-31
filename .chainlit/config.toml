@@ -1,0 +1,33 @@
+[project]
+# Disable telemetry
+enable_telemetry = false
+# Session timeout in seconds (1 hour)
+session_timeout = 3600
+
+[features]
+# Disable unused Chainlit features for a clean enterprise interface
+multi_modal = false
+prompt_playground = false
+speech_to_text = {enabled = false}
+
+[UI]
+name = "Cadrage Sécurité"
+description = "Assistant IA de cadrage sécurité — Powered by CADRAGE-SEC"
+# Show the chainlit.md welcome page on first visit
+show_readme_as_default = false
+# Light theme for a clean professional look
+default_theme = "light"
+# Custom stylesheet (served from /public/style.css)
+# custom_css = "/public/style.css"
+
+[UI.theme.light]
+background = "#F5F6F8"
+paper = "#FFFFFF"
+
+[UI.theme.light.primary]
+main = "#1A3A5C"
+dark = "#0F2440"
+light = "#2E5E96"
+
+[meta]
+generated_by = "1.3.0"
